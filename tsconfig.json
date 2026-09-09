@@ -3,8 +3,12 @@
     "target": "ESNext",
     "module": "ESNext",
     "moduleResolution": "bundler",
-    "lib": ["ESNext"],
-    "types": ["bun"],
+    "lib": [
+      "ESNext"
+    ],
+    "types": [
+      "bun"
+    ],
     "strict": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
@@ -12,5 +16,11 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true
   },
-  "include": ["backend/src/**/*.ts", "tests/**/*.ts"]
+  "include": [
+    "backend/src/**/*.ts",
+    "tests/**/*.ts"
+  ],
+  "exclude": [
+    "tests/e2e"
+  ]
 }
