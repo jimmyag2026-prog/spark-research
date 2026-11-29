@@ -21,7 +21,7 @@ idea → 干实验 → 湿实验 approve → 时间线」这条线在浏览器�
 
 按任务书在 `~/Desktop/spark-research-p7` 建了 worktree，工作了很久（bun install / bun test /
 写了整个 server 层都正常），中途该目录**突然全部 EPERM**：`ls`、`cat`、`git status` 全部
-`Operation not permitted`，而 `stat` 正常、权限位正常（`drwxr-xr-x jimmyclaw`）、无 ACL 无
+`Operation not permitted`，而 `stat` 正常、权限位正常（`drwxr-xr-x user`）、无 ACL 无
 chflags。同时 `~/Desktop/AI4S/**` 一切正常。判断是沙箱策略只放行 `AI4S/` 子树，
 `~/Desktop/<其他>` 不在放行列表里。`cp`/`mv`/`osascript do shell script` 都救不出来。
 

@@ -16,9 +16,9 @@ lane：`W8-1-alpha`（波次 W8）· 分支：`lane/W8-1-alpha`
 
 ### 1.1 方法
 
-`SPARK_RESEARCH_DATA_DIR` 指向 `mktemp -d` 的临时目录（`/private/tmp/claude-502/
+`SPARK_RESEARCH_DATA_DIR` 指向 `mktemp -d` 的临时目录（`/private/tmp/claude-501/
 .../scratchpad/w8-alpha-recall.A7Qmxm`），未碰 `~/.spark-research`。`config set
-contactEmail jyh96321@gmail.com` 进 polite pool（用户邮箱，只用于 OpenAlex/CrossRef
+contactEmail user@example.com` 进 polite pool（用户邮箱，只用于 OpenAlex/CrossRef
 的礼貌头，不做其它用途）。新建临时项目 `w8-alpha-recall`。
 
 检索式与冻结基准取自仓库里的 `docs/taskbooks/v0.6/T{1,2,3,4}_*.md`（已冻结
@@ -273,7 +273,7 @@ expect(calls).toBe(2)
 ```python
 import json
 from collections import Counter
-path = "/Users/jimmyclaw/.spark-research/api_calls.polluted-2026-09-11.jsonl"
+path = "/Users/user/.spark-research/api_calls.polluted-2026-09-11.jsonl"
 aminer = [json.loads(l) for l in open(path, encoding="utf-8") if json.loads(l).get("connector") == "aminer"]
 # ... 见本 lane 执行历史；只读聚合，未产生任何写操作
 ```
@@ -305,7 +305,7 @@ rules.ts`、`backend/src/reviewer/agent.ts`、`backend/src/literature/reading.ts
 Metadata` 类型定义，符合「不改禁止文件」）。
 
 **测试隔离**：召回复测用 `mktemp -d` 出的临时 `SPARK_RESEARCH_DATA_DIR`
-（`/private/tmp/claude-502/.../scratchpad/w8-alpha-recall.*`），未写
+（`/private/tmp/claude-501/.../scratchpad/w8-alpha-recall.*`），未写
 `~/.spark-research` 任何文件；V73 的统计只读了两份既有台账文件，`find` 核实过
 `~/.spark-research/projects/*/api_calls*.jsonl` 不存在（没有可读的项目级台账）。
 

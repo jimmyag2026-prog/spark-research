@@ -207,7 +207,7 @@ error: expect(received).toBe(expected)
 Expected: false
 Received: true
 
-      at <anonymous> (/Users/jimmyclaw/Desktop/AI4S/spark-research-Fa/tests/unit/orchestrator.test.ts:563:25)
+      at <anonymous> (/Users/user/Desktop/AI4S/spark-research-Fa/tests/unit/orchestrator.test.ts:563:25)
 (fail) OrchestratorAgent F-5：未知 task kind 显式失败，planner prompt 与 TASK_KINDS 同源 > 规划出一个已废弃的 'compute' kind：计划里不被静默丢弃，执行结果显式 ok:false，执行日志可见 [1.66ms]
 
  22 pass
@@ -245,7 +245,7 @@ error: expect(received).toContain(expected)
 Expected to contain: "compute"
 Received: [ "analysis", "code", "connector", "subagent", "skill" ]
 
-      at <anonymous> (/Users/jimmyclaw/Desktop/AI4S/spark-research-Fa/tests/unit/orchestrator.test.ts:616:47)
+      at <anonymous> (/Users/user/Desktop/AI4S/spark-research-Fa/tests/unit/orchestrator.test.ts:616:47)
 (fail) OrchestratorAgent F-5：未知 task kind 显式失败，planner prompt 与 TASK_KINDS 同源 > planner prompt 的 kind 白名单 + 逐项说明文字与 TASK_KINDS 同源（双向） [0.97ms]
 
  22 pass
@@ -285,16 +285,16 @@ error: expect(received).toEqual(expected)
 
 - []
 + [
-+   "/Users/jimmyclaw/Desktop/AI4S/spark-research-Fa/backend/src/connectors/base.ts:179:export const MCPConnector = HttpConnector;",
-+   "/Users/jimmyclaw/Desktop/AI4S/spark-research-Fa/backend/src/connectors/base.ts:181:export type MCPConnector = HttpConnector;",
-+   "/Users/jimmyclaw/Desktop/AI4S/spark-research-Fa/backend/src/connectors/base.ts:183:export type MCPConnectorConfig = HttpConnectorConfig;",
-+   "/Users/jimmyclaw/Desktop/AI4S/spark-research-Fa/backend/src/connectors/base.ts:185:export type MCPTool = HttpTool;",
++   "/Users/user/Desktop/AI4S/spark-research-Fa/backend/src/connectors/base.ts:179:export const MCPConnector = HttpConnector;",
++   "/Users/user/Desktop/AI4S/spark-research-Fa/backend/src/connectors/base.ts:181:export type MCPConnector = HttpConnector;",
++   "/Users/user/Desktop/AI4S/spark-research-Fa/backend/src/connectors/base.ts:183:export type MCPConnectorConfig = HttpConnectorConfig;",
++   "/Users/user/Desktop/AI4S/spark-research-Fa/backend/src/connectors/base.ts:185:export type MCPTool = HttpTool;",
 + ]
 
 - Expected  - 1
 + Received  + 6
 
-      at <anonymous> (/Users/jimmyclaw/Desktop/AI4S/spark-research-Fa/tests/unit/connectors_deprecated_aliases.test.ts:42:22)
+      at <anonymous> (/Users/user/Desktop/AI4S/spark-research-Fa/tests/unit/connectors_deprecated_aliases.test.ts:42:22)
 (fail) F-a / F-3：deprecated 别名（MCPConnector/MCPConnectorConfig/MCPTool）不许再出现 > backend/src 与 tests 里没有任何声明或导入这三个旧别名 [82.76ms]
 
  0 pass

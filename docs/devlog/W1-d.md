@@ -143,7 +143,7 @@ Spark Research v0.3.1 · doctor（2026-09-10T00:39:28.352Z）
 ▎运行时
   bun     1.3.14（darwin/arm64）
   ✅ python  <repo>/.venv/bin/python（Python 3.12.12）
-  数据目录  /Users/jimmyclaw/.spark-research
+  数据目录  /Users/user/.spark-research
 
 ▎依赖分层（core 零依赖 · science=openmm · lab=opentrons）
   ✅ core      文献 / idea / novelty / 记录 / 报告（零 Python 依赖，只需要 bun）

@@ -178,8 +178,8 @@ describe("doctor 运行实例 · 端口清单与命令输出解析", () => {
   });
 
   test("parseLsofCwd：从 -Fn 字段输出里取 n 开头那行", () => {
-    expect(parseLsofCwd("p79165\nfcwd\nn/Users/jimmyclaw/Desktop/AI4S/spark-research-a7\n")).toBe(
-      "/Users/jimmyclaw/Desktop/AI4S/spark-research-a7",
+    expect(parseLsofCwd("p79165\nfcwd\nn/Users/user/Desktop/AI4S/spark-research-a7\n")).toBe(
+      "/Users/user/Desktop/AI4S/spark-research-a7",
     );
     expect(parseLsofCwd("p79165\nfcwd\n")).toBeNull();
   });

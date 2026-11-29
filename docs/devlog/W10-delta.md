@@ -166,7 +166,7 @@ Received: null
   ✅:4321    版本一致（v0.9.1）
       pid 81821 · 启动于 Wed Sep 16 00:07:43 2026
       bun backend/src/index.ts server 4321
-      cwd /Users/jimmyclaw/Desktop/AI4S/spark-research-u57
+      cwd /Users/user/Desktop/AI4S/spark-research-u57
       前端产物：这个实例没报（v0.10 之前的构建不带 frontendBuilt 字段）——只能自己打开 :4321 看
 ```
 
@@ -178,12 +178,12 @@ $ bun backend/src/index.ts doctor --port 4399
   ✅:4321    版本一致（v0.9.1）
       pid 81821 · 启动于 Wed Sep 16 00:07:43 2026
       bun backend/src/index.ts server 4321
-      cwd /Users/jimmyclaw/Desktop/AI4S/spark-research-u57
+      cwd /Users/user/Desktop/AI4S/spark-research-u57
       前端产物：这个实例没报（v0.10 之前的构建不带 frontendBuilt 字段）——只能自己打开 :4321 看
   ✅:4399    版本一致（v0.9.1）
       pid 92891 · 启动于 Wed Sep 16 02:05:42 2026
       bun backend/src/index.ts server 4399
-      cwd /Users/jimmyclaw/Desktop/AI4S/spark-research-delta
+      cwd /Users/user/Desktop/AI4S/spark-research-delta
       前端产物：这个实例没报（v0.10 之前的构建不带 frontendBuilt 字段）——只能自己打开 :4399 看
 ```
 
@@ -201,12 +201,12 @@ $ bun backend/src/index.ts doctor --port 4399
   ✅:4399    版本一致（v0.9.1）
       pid 93004 · 启动于 Wed Sep 16 02:06:23 2026
       bun backend/src/index.ts server 4399
-      cwd /Users/jimmyclaw/Desktop/AI4S/spark-research-delta
+      cwd /Users/user/Desktop/AI4S/spark-research-delta
       ❌ 前端产物：这个实例没有（浏览器打开 :4399 只会看到构建指引页）
          修复：到这个实例的 checkout 里 bun run build:web，然后重起它
 
 ▎前端（当前 checkout）
-  ❌ 未构建  /Users/jimmyclaw/Desktop/AI4S/spark-research-delta/frontend/workspace/dist
+  ❌ 未构建  /Users/user/Desktop/AI4S/spark-research-delta/frontend/workspace/dist
       修复：bun run build:web
 ```
 

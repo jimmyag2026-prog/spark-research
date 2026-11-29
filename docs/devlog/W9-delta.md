@@ -151,7 +151,7 @@ Bun.connect 裸 TCP    → {"status":"ok","service":"spark-research","version":"
   ✅:4321    版本一致（v0.8.0）
       pid 8298 · 启动于 Tue Sep 15 10:56:02 2026
       bun backend/src/index.ts server 4321
-      cwd /Users/jimmyclaw/Desktop/AI4S/spark-research-delta
+      cwd /Users/user/Desktop/AI4S/spark-research-delta
 ```
 
 没有实例时：

@@ -19,7 +19,7 @@ worktree `~/Desktop/AI4S/spark-research-beta`，分支 `feat/W9-beta`，基线 `
 
 ```
 $ bun scripts/inventory-model-names.ts
-数据目录：/Users/jimmyclaw/.spark-research · 模型名 2 个
+数据目录：/Users/user/.spark-research · 模型名 2 个
 ```
 
 | 模型名 | 调用次数 | 出现在 | 现行路由 | 判据 | 单价表 |

@@ -360,13 +360,13 @@ SDK 需要重新生成。
 
 ```
 $ lsof -nP -iTCP:4321 -sTCP:LISTEN
-spark-res 79165 jimmyclaw ... TCP 127.0.0.1:4321 (LISTEN)
+spark-res 79165 user ... TCP 127.0.0.1:4321 (LISTEN)
 
 $ ps -o args=,ppid=,lstart= -p 79165
 ./dist/spark-research server 4321    1    Sat Sep 12 11:46:45 2026
 
 $ lsof -a -p 79165 -d cwd
-n/Users/jimmyclaw/Desktop/AI4S/spark-research-a7      ← 这个目录已经不存在了
+n/Users/user/Desktop/AI4S/spark-research-a7      ← 这个目录已经不存在了
 
 $ curl -s localhost:4321/api/health
 {"status":"ok","service":"spark-research","version":"0.8.0-alpha.3"}
@@ -751,7 +751,7 @@ async function chatOnce(message: string) {
 ```
 t1-protein-r3 r1: HTTP 200 墙钟 54.4s 调用 0 失败 0
 $ ls -t ~/.spark-research/projects/*/usage.jsonl | head -1
-/Users/jimmyclaw/.spark-research/projects/speed-probe/usage.jsonl      ← 那 54 秒的三次模型调用记在这里
+/Users/user/.spark-research/projects/speed-probe/usage.jsonl      ← 那 54 秒的三次模型调用记在这里
 $ grep -n "project" backend/src/server/routes/session.ts | head
 61:      projectSlug: ctx.agent.projectForSession(sessionId)?.slug ?? null,   ← 只按 sessionId 反查，query 一个字不读
 ```
